@@ -1,4 +1,4 @@
 Wiki for the spida package
 
-== Issues ==
+## Issues
 * Combine 'long' and 'tolong'
