@@ -1,3 +1,4 @@
 == media wiki == 
 and now
 Can we do math: <math>\beta_1</math>?
+Yes. although very poorly aligned.
